@@ -1,0 +1,681 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+}
+
+.heder {
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 5px 5px;
+    background-color: rgb(51, 51, 51);
+}
+
+.logo {
+    display: flex;
+}
+
+.logo #menu-bar {
+    color: rgb(253, 226, 106);
+    align-self: anchor-center;
+    margin: 0 10px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.logo h1 {
+    font-size: 1.5rem;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+.nav-link nav {
+    /* border: 2px solid red; */
+    display: flex;
+    width: 60vw;
+    justify-content: space-around;
+}
+
+.nav-link nav ul {
+    list-style: none;
+}
+
+.nav-link nav input {
+    border: none;
+    width: 25vw;
+    height: 5vh;
+    padding: 0 5px;
+    background-color: rgba(109, 106, 106, 0.719);
+    border-radius: 10px;
+}
+
+::placeholder {
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+}
+
+.icon1 {
+    position: absolute;
+    color: rgb(255, 255, 255);
+    left: 59%;
+    top: 13px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.icon1:hover {
+    color: rgb(253, 226, 106);
+}
+
+.icon2 {
+    padding: 5px;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    background-color: rgba(109, 106, 106, 0.719);
+    cursor: pointer;
+}
+
+.icon2:hover {
+    color: rgb(253, 226, 106);
+}
+
+.icon-border {
+    text-align: center;
+    padding: 5px 20px;
+    background-color: rgb(253, 226, 106);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.6s ease;
+}
+
+.icon-border:hover {
+    background-color: rgb(245, 222, 179);
+}
+
+.icon3 {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.nav-link ul a {
+    color: rgb(14, 13, 13);
+    text-decoration: none;
+    text-align: center;
+    margin: 0 10px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+                                     /* Slide bar Menu */             
+.slide-bar{
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1000;
+    background: rgb(0, 0, 0, .3);
+    backdrop-filter: blur(10px);
+    display: none;
+}
+
+.slide-bar.active{
+    display: block;
+}
+
+.slide-bar .navbar{
+    height: 100%;
+    width: 35rem;
+    background-color: rgb(0, 0, 0, 0.8);
+    padding: 2rem;
+    overflow-y: scroll;
+    animation: alide-in .2s cubic-bezier(.32, .85, .21, 1.26);
+}
+
+.navbar #close-btn{
+    border: 2px solid rgb(250, 247, 247);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10rem;
+    cursor: pointer;
+}
+
+.navbar #close-btn:hover{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+
+.slide-bar .navbar a{
+    display: block;
+    color: rgb(248, 209, 80);
+    text-decoration: none;
+    margin: 10px;
+    padding: 5px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.slide-bar .navbar a:hover{
+    color: rgb(255, 255, 255);
+}
+
+.genere h1{
+    color: rgb(228, 225, 225);
+    /* border: 2px solid red; */
+    padding: 5px;
+    text-align: center;
+    background-color: black;
+    border-radius: 10rem;
+    font-size: 1.7rem;
+}
+
+.link-anime{
+    column-count: 2;
+}
+
+/* end  slide */
+
+.contaner {
+    display: flex;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    /* border: 2px solid red; */
+    overflow: hidden;
+}
+
+.co-contaner .images img {
+    width: 100vw;
+    height: 90vh;
+}
+
+.main-contaner {
+    position: relative;
+    width: 100%;
+    float: left;
+    animation: 10s slide infinite;
+}
+
+.main-contaner .co-contaner .Side-text {
+    width: 40vw;
+    position: absolute;
+    align-self: anchor-center;
+    margin: 10px;
+    padding: 10px;
+}
+
+.main-contaner .co-contaner .Side-text h4 {
+    color: rgb(248, 209, 80);
+    margin: 5px 0;
+    font-size: 18px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.main-contaner .co-contaner .Side-text h1 {
+    color: rgb(255, 255, 255);
+    font-size: 2.5rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 500;
+    margin: 5px 0;
+}
+
+.co-contaner .icon-tv {
+    display: flex;
+    margin: 5px 0;
+}
+
+.co-contaner .icon-tv p {
+    margin: 10px 10px 10px 0px;
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+}
+
+.co-contaner .icon-tv p i {
+    padding: 0 8px;
+}
+
+.Side-text .play-btn {
+    display: flex;
+}
+
+.Side-text .play-btn .btn1 {
+    padding: 7px 20px;
+    margin: 10px 10px 10px 0px;
+    background-color: rgb(248, 209, 80);
+    border-radius: 10px;
+}
+
+.Side-text .play-btn .btn1:hover {
+    background-color: rgb(253, 253, 146);
+}
+
+.Side-text .play-btn .btn1 a {
+    color: rgb(0, 0, 0);
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.Side-text .play-btn .btn2 {
+    padding: 7px 20px;
+    margin: 10px;
+}
+
+.Side-text .play-btn .btn2 a {
+    color: rgb(255, 254, 254);
+    text-align: center;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+    transition: .5s ease;
+}
+
+.btn2 i {
+    color: rgb(255, 255, 255);
+    font-size: 13px;
+    padding: 0px 5px;
+}
+
+.btn2 i:hover {
+    color: rgb(253, 253, 146);
+}
+
+.Side-text .play-btn .btn2 a:hover {
+    color: rgb(253, 253, 146);
+}
+
+.main-contaner .co-contaner .Side-text p {
+    color: rgb(255, 255, 255);
+    margin: 10px 0;
+    font-size: 17px;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+.main-populer {
+    margin: 10px;
+    overflow: hidden;
+}
+
+.co-populer {
+    padding: 20px 0;
+    display: flex;
+    width: calc(160px * 14);
+    animation: scroll 10s linear infinite;
+}
+
+.main-populer h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 10px 80px;
+    color: rgb(253, 226, 106);
+}
+
+.co-populer .card {
+    width: 15rem;
+    height: 20rem;
+    margin: 10px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.co-populer .card h3 {
+    color: rgb(255, 255, 255);
+    margin: 5px 0;
+    text-align: center;
+}
+
+.co-populer .card:hover {
+    box-shadow: 0px 4px 8px 0 rgba(161, 160, 160, 0.911), 0px 6px 20px 0px rgb(158, 157, 157);
+    transform: scale(1.05);
+    transition: 1s;
+}
+
+.co-populer .card img {
+    width: 15rem;
+    height: 17rem;
+    transition: 0.7s ease-in-out;
+}
+
+.text-latest h1 {
+    color: rgb(253, 226, 106);
+    font-size: 2.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 10px 80px;
+}
+
+.co-latest {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 10px 0;
+}
+
+.co-latest .card-latest {
+    border: 2px solid rgb(245, 222, 179);
+    width: 15rem;
+    height: 20rem;
+    overflow: hidden;
+    text-align: center;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.co-latest .card-latest:hover {
+    transform: scale(1.05);
+    transition: 1s;
+}
+
+.co-latest .card-latest img {
+    width: 14rem;
+    height: 15rem;
+    border-radius: 10px;
+    margin: 2px 0;
+}
+
+.co-latest .card-latest h2 {
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+.co-latest .card-latest h2:hover {
+    color: rgb(253, 226, 106);
+}
+
+.card-latest .latest-icon {
+    display: flex;
+    margin: 0 4px;
+    cursor: pointer;
+}
+
+.card-latest .latest-icon p {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 5px 10px;
+    padding: 2px 10px;
+    color: rgb(255, 255, 255);
+}
+
+.card-latest .latest-icon p:hover {
+    color: rgb(253, 226, 106);
+}
+
+
+.card-latest .latest-icon i {
+    color: white;
+    margin: 7px 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.card-latest .latest-icon i:hover {
+    color: rgb(253, 226, 106);
+}
+
+.latest-more {
+    display: flex;
+    justify-content: center;
+}
+
+.latest-more a {
+    color: black;
+    background-color: rgb(248, 209, 80);
+    text-decoration: none;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin: 10px 0;
+}
+
+.latest-more a:hover {
+    background-color: rgb(253, 253, 146);
+}
+
+.main-footer {
+    background-color: rgb(61, 61, 61);
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.co-footer {
+    width: 80vw;
+    margin: 10px 5px;
+    padding: 10px;
+}
+
+.co-footer h1 {
+    font-size: 2.3rem;
+    font-weight: 800;
+    margin: 5px 0;
+}
+
+.co-footer p {
+    font-size: 16px;
+    color: rgb(218, 217, 217);
+    margin: 10px 0;
+}
+
+.span-footer {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.span-footer span {
+    border: 2px solid black;
+    padding: 7px;
+    background-color: rgb(0, 0, 0);
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+.span-footer h4 {
+    color: rgb(197, 197, 197);
+}
+
+.span-footer h4:hover {
+    color: rgb(253, 253, 146);
+}
+
+.term-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 10px 0;
+}
+
+.link-footer {
+    padding: 10px;
+}
+
+.link-footer a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    margin: 10px 10px;
+    font-size: 18px;
+}
+
+.link-footer a:hover {
+    color: rgb(253, 253, 146);
+}
+
+.icon-footer {
+    margin: 10px 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+}
+
+.icon-footer a {
+    border-radius: 5px;
+    padding: 10px;
+    background-color: rgb(0, 0, 0);
+}
+
+.icon-footer i {
+    font-size: 20px;
+    text-align: center;
+    color: rgb(231, 230, 230);
+}
+
+.icon-footer i:hover {
+    color: rgb(253, 253, 146);
+}
+
+.copyright-footer h1 {
+    font-size: 18px;
+    text-align: center;
+    padding: 20px 0;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.copyright-footer span {
+    color: rgb(253, 226, 106);
+}
+
+@keyframes slide {
+    0% {
+        left: 0;
+    }
+
+    10% {
+        left: 0;
+    }
+
+    20% {
+        left: -100%;
+    }
+
+    30% {
+        left: -100%;
+    }
+
+    40% {
+        left: -200%;
+    }
+
+    50% {
+        left: -200%;
+    }
+
+    55% {
+        left: -300%;
+    }
+
+    65% {
+        left: -300%;
+    }
+
+    66% {
+        left: -200%;
+    }
+
+    74% {
+        left: -200%;
+    }
+
+    75% {
+        left: -100%;
+    }
+
+    85% {
+        left: -100%;
+    }
+
+    90% {
+        left: 0%;
+    }
+
+    100% {
+        left: 0%;
+    }
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(calc(-125px * 6))
+    }
+}
+
+@keyframes slide-in{
+    from{
+        opacity: 0;
+        transform: translateX(-10rem);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media screen and (max-width:600px) {
+    
+.nav-link nav input{
+    /* border: 2px solid red; */
+    display: none;
+    /* position: absolute;
+    top: 2.5rem;
+    left: 0;
+    z-index: 1;
+    width: 60%;
+    align-items: center;*/
+} 
+
+.icon1 {
+    position: relative;
+    top: 8px;
+}
+
+.slide-bar .navbar{
+    width: 22rem;
+}
+
+.main-contaner .co-contaner .Side-text{
+    width: 90%;
+}
+
+.main-contaner .co-contaner .Side-text h1{
+    font-size: 2rem;
+}
+
+.main-populer h1{
+    font-size: 1.5rem;
+}
+
+.text-latest h1{
+    font-size: 1.7rem;
+}
+
+.btn2 i{
+    display: none;
+}
+
+.nav-link ul a{
+    font-size: 15px;
+}
+
+}

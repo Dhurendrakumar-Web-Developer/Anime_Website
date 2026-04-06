@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.login-contaner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    height: 100vh;
+    background-image: linear-gradient(rgba(85, 84, 84, 0.678), rgba(77, 75, 75, 0.678)), url(/Image/demon-slayers.jpg);
+}
+
+.co-login{
+    width: 50%;
+    align-items: center;
+    text-align: center;
+    border-radius: 18px;
+    padding: 10px;
+    background-color: rgb(230, 229, 229);
+    box-shadow: 0px 4px 8px 0 rgba(161, 160, 160, 0.911), 0px 6px 20px 0px rgb(158, 157, 157);
+}
+
+.co-login h1{
+    font-size: 2.2rem;
+    font-weight: 600;
+    margin: 10px 0;
+    padding: 10px 0;
+}
+
+.co-login input{
+    width: 70%;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+    border: 1px solid rgb(143, 142, 142);
+    box-shadow: 0px 4px 8px 0 rgba(161, 160, 160, 0.911), 0px 6px 20px 0px rgb(158, 157, 157)
+}
+
+.log-button a{
+    text-decoration: none;
+    font-size: 20px;
+    margin: 10px 0;
+    color: rgb(40, 2, 253);
+}
+
+.log-button a:hover{
+    color: rgb(80, 91, 248);
+}
+
+.co-login .login-button{
+    margin: 20px;
+
+}
+
+.co-login .login-button .Submit{
+    border: 1px solid black;
+    padding: 5px 20px;
+    border-radius: 10px;
+    width: 7rem;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 20px;
+    background-color: rgb(253, 195, 5);
+    color: rgb(8, 8, 8);
+}
+
+.co-login .login-button .Submit:hover{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+
+.registration-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.registration-button h2{
+    font-size: 20px;
+    color: rgb(12, 12, 12);
+    font-weight: 600;
+    margin: 10px 5px;
+}
+
+.registration-button a{
+    text-decoration: none;
+    color: rgb(0, 0, 255);
+    font-size: 20px;
+    margin: 10px 5px;
+}
+
+.registration-button a:hover{
+    color: rgb(84, 84, 252);
+}
